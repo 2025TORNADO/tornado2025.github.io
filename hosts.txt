@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Japonais TORNADO</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .logo {
+      width: 200px;
+      /* 可根据实际logo尺寸调整，这里假设是文字模拟logo，若有真实图片替换为img标签 */
+      margin: 0 auto 10px;
+      font-size: 2em;
+      font-weight: bold;
+    }
+
+    .tagline {
+      font-style: italic;
+      color: #666;
+    }
+
+    .food-img {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    .section {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      color: #d35400;
+      border-bottom: 2px solid #f39c12;
+      padding-bottom: 5px;
+    }
+
+    .contact-info p {
+      margin: 5px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #d35400;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 4px;
+      margin-top: 10px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #e67e22;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="logo">TORNADO</div>
+    <p class="tagline">Restaurant Japonais</p>
+    <!-- 若有真实宣传图，替换下面src内容，这里用文字描述占位示意 -->
+    <img src="your-food-image.jpg" alt="Plats japonais délicieux" class="food-img"> 
+  </header>
+
+  <section class="section">
+    <h2>À Propos</h2>
+    <p>Bienvenue au Restaurant Japonais TORNADO ! Nous vous proposons une cuisine japonaise authentique, préparée avec soin
+      et des ingrédients frais. Que ce soit pour un repas à emporter ou pour découvrir les saveurs du Japon, nous sommes
+      ravis de vous accueillir.</p>
+    <a href="#" class="btn">Commander en Ligne</a>
+  </section>
+
+  <section class="section">
+    <h2>Horaires d'Ouverture</h2>
+    <p><strong>Du MARDI au SAMEDI</strong>: 11h30 - 14h00 & 17h30 - 21h30</p>
+    <p><strong>DIMANCHE</strong>: 17h30 - 21h30</p>
+  </section>
+
+  <section class="section">
+    <h2>Contact</h2>
+    <div class="contact-info">
+      <p>Tél: 09 82 36 20 36</p>
+      <p>2 Rue Jules Ferry, 33290 Blanquefort</p>
+    </div>
+  </section>
+</body>
+
+</html>
